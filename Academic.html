@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Iyunga sec school</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="method.css">
+</head>
+<body>
+<header class="school-header">
+    <img src="logo.png"
+         alt="Iyunga Secondary School Logo"
+         class="school-logo">
+    <div class="school-title">
+        <h2>Iyunga Secondary School</h2>
+        <p>Discipline • Knowledge • Excellence</p>
+    </div>
+</header>
+<h1>
+    <marquee>
+        Welcome to Iyunga Secondary School — Where Education Meets Discipline, Innovation, Talent and Excellence to Shape Responsible Leaders of Tomorrow
+    </marquee>
+</h1>
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="met.html">About Us</a>
+	<a href="Academic.html">Academic</a>
+	<a href="mm.php">Contact Us</a>
+	<a href="registered.php" class="view-button">
+            View Registered Students
+        </a>
+		<a href="register.php" class="view-button">
+            Register New Student
+        </a>
+</div>
+<button id="darkModeBtn">🌙 Dark Mode</button>
+<img width="80%" height="80%" src="academic.png" alt="Iyunga Sec School">
+    <section class="academics-intro">
+        <h1>Academic Programs</h1>
+        <p>
+            Welcome to the Academic Department of Iyunga Secondary School.
+            Our academic programs are designed to provide students with
+            quality education, practical knowledge, critical thinking skills,
+            creativity and discipline necessary for academic and personal
+            development.
+        </p>
+    </section>
+         CLASSES
+		 <section>
+		 <div>
+        <h2>Our Classes</h2>
+                <h3>Form One</h3>
+                <p>
+                    Students are introduced to secondary school education
+                    and develop strong foundations in different academic
+                    subjects.
+                </p>
+            </div>
+            <div class="academic-card">
+                <h3>Form Two</h3>
+                <p>
+                    Students continue developing their knowledge, skills
+                    and understanding of different subjects.
+                </p>
+            </div>
+            <div class="academic-card">
+                <h3>Form Three</h3>
+                <p>
+                    Students deepen their academic knowledge and prepare
+                    for more advanced learning and examinations.
+                </p>
+            </div>
+            <div class="academic-card">
+                <h3>Form Four</h3>
+                <p>
+                    Students prepare for national examinations and develop
+                    the knowledge and skills required for further education.
+                </p>
+            </div>
+			</section>
+         SUBJECTS
+        <h2>Subjects Offered</h2>
+<ol>
+<li>Mathematics</li>
+<li> English </li>
+<li>Kiswahili</li>
+<li>Biology</li>
+<li>Chemistry</li>
+<li>Physics</li>
+<li>Geography</li>
+<li>History</li>
+<li>Computer Studies</li>
+<li>Agriculture</li>
+</ol>
+        <h2>Our Academic Focus</h2>
+                <h3> Quality Education</h3>
+                <p>
+                    We are committed to providing quality education that
+                    helps students achieve their academic goals.
+                </p>
+                <h3> Critical Thinking</h3>
+                <p>
+                    Students are encouraged to think critically, solve
+                    problems and develop independent learning skills.
+                </p>
+            </div>
+                <h3> Creativity & Innovation</h3>
+                <p>
+                    We encourage students to develop creativity and use
+                    innovative ideas to solve real-world problems.
+                </p>
+            </div>
+                <h3> Academic Excellence</h3>
+                <p>
+                    Our goal is to help every student reach their full
+                    academic potential and achieve excellence.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <footer>
+
+        &copy; 2026 Iyunga Secondary School.
+        All Rights Reserved.
+
+    </footer>
+    <script>
+window.addEventListener("load", function () {
+
+    console.log("Iyunga Secondary School website loaded successfully!");
+
+    const title = document.querySelector("h1");
+
+    if (title) {
+
+        title.style.opacity = "0";
+        title.style.transform = "translateY(-30px)";
+
+        setTimeout(() => {
+
+            title.style.transition = "all 1s ease";
+            title.style.opacity = "1";
+            title.style.transform = "translateY(0)";
+
+        }, 200);
+    }
+});
+
+
+const footer = document.querySelector("footer");
+
+if (footer) {
+
+    const year = new Date().getFullYear();
+
+    footer.innerHTML =
+        `&copy; ${year} Iyunga Secondary School. All rights reserved.`;
+}
+
+
+const links = document.querySelectorAll("a");
+
+links.forEach(function (link) {
+
+    if (link.href === window.location.href) {
+
+        link.classList.add("active-link");
+    }
+
+});
+
+
+links.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        link.style.transform = "scale(0.95)";
+
+        setTimeout(() => {
+
+            link.style.transform = "scale(1)";
+
+        }, 150);
+
+    });
+
+});
+
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML = "↑";
+topButton.id = "topButton";
+topButton.title = "Back to top";
+
+document.body.appendChild(topButton);
+
+
+topButton.addEventListener("click", function () {
+
+    window.scrollTo({
+
+        top: 0,
+        behavior: "smooth"
+
+    });
+
+});
+
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 300) {
+
+        topButton.style.display = "block";
+
+    } else {
+
+        topButton.style.display = "none";
+    }
+
+});
+
+
+const tableRows = document.querySelectorAll("table tr");
+
+tableRows.forEach(function (row, index) {
+
+    if (index !== 0) {
+
+        row.addEventListener("mouseenter", function () {
+
+            row.style.backgroundColor = "#e8f5e9";
+            row.style.transition = "0.3s";
+
+        });
+
+
+        row.addEventListener("mouseleave", function () {
+
+            row.style.backgroundColor = "";
+
+        });
+
+    }
+
+});
+
+
+const darkModeBtn = document.getElementById("darkModeBtn");
+
+if (darkModeBtn) {
+
+    darkModeBtn.addEventListener("click", function () {
+
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+
+            darkModeBtn.innerHTML = "☀️ Light Mode";
+
+        } else {
+
+            darkModeBtn.innerHTML = "🌙 Dark Mode";
+
+        }
+
+    });
+
+}
+</script>
+
+</body>
+
+</html>

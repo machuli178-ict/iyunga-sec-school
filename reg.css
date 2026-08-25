@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================
+   FIXED NAVIGATION BAR
+   ========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background-color: #1b5e20;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* SCHOOL NAME */
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #2e7d32;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+   ========================= */
+
+.container {
+    width: 80%;
+    margin: 120px auto 50px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+/* =========================
+   HEADINGS
+   ========================= */
+
+h1 {
+    text-align: center;
+    color: #1b5e20;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   FORM
+   ========================= */
+
+form {
+    width: 60%;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #1b5e20;
+}
+
+
+/* =========================
+   REGISTER BUTTON
+   ========================= */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+
+    background: #1b5e20;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #2e7d32;
+}
+
+
+/* =========================
+   TABLE
+   ========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background: #1b5e20;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+
+/* =========================
+   VIEW BUTTON
+   ========================= */
+
+.view-button {
+    display: block;
+    width: fit-content;
+
+    margin: 25px auto 0;
+    padding: 12px 20px;
+
+    background: #1b5e20;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.view-button:hover {
+    background: #2e7d32;
+}

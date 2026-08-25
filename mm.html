@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contact Us</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="method.css">
+</head>
+<body>
+<header class="school-header">
+
+    <img src="logo.png"
+         alt="Iyunga Secondary School Logo"
+         class="school-logo">
+
+    <div class="school-title">
+        <h2>Iyunga Secondary School</h2>
+        <p>Discipline • Knowledge • Excellence</p>
+    </div>
+
+</header>
+
+<h1>
+    <marquee>
+        Welcome to Iyunga Secondary School — Where Education Meets Discipline, Innovation, Talent and Excellence to Shape Responsible Leaders of Tomorrow
+    </marquee>
+</h1>
+
+<div class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="met.html">About Us</a>
+    <a href="mm.html">Contact Us</a>
+<a href="Academic.html">Academic</a>
+<a href="registered.php" class="view-button">
+            View Registered Students
+        </a>
+		<a href="register.php" class="view-button">
+            Register New Student
+        </a>
+</div>
+
+<button id="darkModeBtn">🌙 Dark Mode</button>
+<img width="80%" height="80%" src="yes.png" alt="Iyunga Sec School">
+<h2>Please Fill the Form Below</h2>
+<form action="#" method="GET">
+<input type="text" placeholder="your email"><br>
+<input type="text" placeholder="your message"><br>
+<input type="radio" id="visited" name="Iyunga sec school_visit" value="YES">
+<label for="visited">I have visited Iyunga Sec School</label><br>
+<input type="radio" id="not visited" name="Iyunga visit" value="NO">
+<label for="not_visited">I have never visited Iyunga se School</label><br>
+<h4>do you like our services?</h4>
+<label>
+<input type="checkbox" name="services">
+YES
+</label>
+<label>
+<input type="checkbox" name="services">
+NO
+</label>
+<label>
+<input type="checkbox" name="services">
+Undecided
+</label><br>
+<button>Submit Message</button>
+</form><br>
+<footer>
+&copy;copyright reserved to Iyunga Sec School
+</footer>
+<script>
+window.addEventListener("load", function () {
+
+    console.log("Iyunga Secondary School website loaded successfully!");
+
+    const title = document.querySelector("h1");
+
+    if (title) {
+
+        title.style.opacity = "0";
+        title.style.transform = "translateY(-30px)";
+
+        setTimeout(() => {
+
+            title.style.transition = "all 1s ease";
+            title.style.opacity = "1";
+            title.style.transform = "translateY(0)";
+
+        }, 200);
+    }
+});
+
+
+const footer = document.querySelector("footer");
+
+if (footer) {
+
+    const year = new Date().getFullYear();
+
+    footer.innerHTML =
+        `&copy; ${year} Iyunga Secondary School. All rights reserved.`;
+}
+
+
+const links = document.querySelectorAll("a");
+
+links.forEach(function (link) {
+
+    if (link.href === window.location.href) {
+
+        link.classList.add("active-link");
+    }
+
+});
+
+
+links.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        link.style.transform = "scale(0.95)";
+
+        setTimeout(() => {
+
+            link.style.transform = "scale(1)";
+
+        }, 150);
+
+    });
+
+});
+
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML = "↑";
+topButton.id = "topButton";
+topButton.title = "Back to top";
+
+document.body.appendChild(topButton);
+
+
+topButton.addEventListener("click", function () {
+
+    window.scrollTo({
+
+        top: 0,
+        behavior: "smooth"
+
+    });
+
+});
+
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 300) {
+
+        topButton.style.display = "block";
+
+    } else {
+
+        topButton.style.display = "none";
+    }
+
+});
+
+
+const tableRows = document.querySelectorAll("table tr");
+
+tableRows.forEach(function (row, index) {
+
+    if (index !== 0) {
+
+        row.addEventListener("mouseenter", function () {
+
+            row.style.backgroundColor = "#e8f5e9";
+            row.style.transition = "0.3s";
+
+        });
+
+
+        row.addEventListener("mouseleave", function () {
+
+            row.style.backgroundColor = "";
+
+        });
+
+    }
+
+});
+
+
+const darkModeBtn = document.getElementById("darkModeBtn");
+
+if (darkModeBtn) {
+
+    darkModeBtn.addEventListener("click", function () {
+
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+
+            darkModeBtn.innerHTML = "☀️ Light Mode";
+
+        } else {
+
+            darkModeBtn.innerHTML = "🌙 Dark Mode";
+
+        }
+
+    });
+
+}
+</script>
+</body>
+</html>

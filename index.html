@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Iyunga Sec School</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="method.css">
+</head>
+<body>
+<header class="school-header">
+
+    <img src="logo.png"
+         alt="Iyunga Secondary School Logo"
+         class="school-logo">
+
+    <div class="school-title">
+        <h2>Iyunga Secondary School</h2>
+        <p>Discipline • Knowledge • Excellence</p>
+    </div>
+
+</header>
+
+<h1>
+    <marquee>
+        Welcome to Iyunga Secondary School — Where Education Meets Discipline, Innovation, Talent and Excellence to Shape Responsible Leaders of Tomorrow
+    </marquee>
+</h1>
+
+<div class="navbar">
+
+    <a href="index.html">Home</a>
+    <a href="met.html">About Us</a>
+	<a href="Academic.html">Academic</a>
+	<a href="mm.php">Contact Us</a>
+<a href="registered.php" class="view-button">
+            View Registered Students
+        </a>
+		<a href="register.php" class="view-button">
+            Register New Student
+        </a>
+</div>
+<div class="profile">
+    <img src="ze.jpg" class="profile-image" alt="My Picture">
+    <p>Developer</p>
+</div>
+<button id="darkModeBtn">🌙 Dark Mode</button>
+<img src="chris.jfif" height="500px" width="80%">
+<p>This School It is better For learning</p>
+<h2>About iyunga sec School</h2>
+<p>iyunga sec School centers began as small community programs created to help working parents take care of their children during the day. In the late 19th and early 20th centuries, many families moved to cities because of industrialization, and both parents often needed to work. As a result, churches, charities, and local organizations started opening child care centers where children could stay safely while their parents were at work. These early centers mainly focused on providing food, safety, and supervision for children from low-income families.</p>
+<h3>Growth and Education </h3>
+<p>As time passed, people realized that iyunga sec School centers could do more than just supervise children. During the mid-20th century, educators development experts emphasized the importance of early childhood education. Many day care centers started including learning activities such as reading, singing, drawing, and social interaction. Governments in different countries also began supporting early childhood education programs because they understood that young children develop important skills during their early years.</p>
+<h3>Mordenity in society Services</h3>
+<p>Today, iyunga sec School provide a combination of education, care, and social development for many people. iyunga sec school also often have trained teachers, safe learning environments, playgrounds, and structured programs designed for different age groups. Technology and improved teaching methods have also influenced the way children learn in day care settings. Many parents now choose day care centers not only for supervision but also to help their children build communication, creativity, and problem-solving skills before starting primary school.</p>
+<h2>Our Team</h2>
+<table border="1" class ="center">
+<tr>
+<th>Manager</th>
+<th>Hod-Play & games</th>
+<th>Hod-Meals</th>
+<th>Hod-Security</th>
+</tr>
+<tr>
+<td><img width="50%" height="30%" src="manager.png" alt="manager"></td>
+<td><img width="50%" height="30%" src="games.png" alt="Hod"></td>
+<td><img width="100%" height="100%" src="food.png" alt="Hod"></td>
+<td><img width="100%" height="100%" src="security.png" alt="Security"></td>
+</tr>
+</table>
+<footer>
+&copy;copyright reserved to Iyunga sec school
+</footer>
+<script>
+window.addEventListener("load", function () {
+
+    console.log("Iyunga Secondary School website loaded successfully!");
+
+    const title = document.querySelector("h1");
+
+    if (title) {
+
+        title.style.opacity = "0";
+        title.style.transform = "translateY(-30px)";
+
+        setTimeout(() => {
+
+            title.style.transition = "all 1s ease";
+            title.style.opacity = "1";
+            title.style.transform = "translateY(0)";
+
+        }, 200);
+    }
+});
+
+
+const footer = document.querySelector("footer");
+
+if (footer) {
+
+    const year = new Date().getFullYear();
+
+    footer.innerHTML =
+        `&copy; ${year} Iyunga Secondary School. All rights reserved.`;
+}
+
+
+const links = document.querySelectorAll("a");
+
+links.forEach(function (link) {
+
+    if (link.href === window.location.href) {
+
+        link.classList.add("active-link");
+    }
+
+});
+
+
+links.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        link.style.transform = "scale(0.95)";
+
+        setTimeout(() => {
+
+            link.style.transform = "scale(1)";
+
+        }, 150);
+
+    });
+
+});
+
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML = "↑";
+topButton.id = "topButton";
+topButton.title = "Back to top";
+
+document.body.appendChild(topButton);
+
+
+topButton.addEventListener("click", function () {
+
+    window.scrollTo({
+
+        top: 0,
+        behavior: "smooth"
+
+    });
+
+});
+
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 300) {
+
+        topButton.style.display = "block";
+
+    } else {
+
+        topButton.style.display = "none";
+    }
+
+});
+
+
+const tableRows = document.querySelectorAll("table tr");
+
+tableRows.forEach(function (row, index) {
+
+    if (index !== 0) {
+
+        row.addEventListener("mouseenter", function () {
+
+            row.style.backgroundColor = "#e8f5e9";
+            row.style.transition = "0.3s";
+
+        });
+
+
+        row.addEventListener("mouseleave", function () {
+
+            row.style.backgroundColor = "";
+
+        });
+
+    }
+
+});
+
+
+const darkModeBtn = document.getElementById("darkModeBtn");
+
+if (darkModeBtn) {
+
+    darkModeBtn.addEventListener("click", function () {
+
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+
+            darkModeBtn.innerHTML = "☀️ Light Mode";
+
+        } else {
+
+            darkModeBtn.innerHTML = "🌙 Dark Mode";
+
+        }
+
+    });
+
+}
+</script>
+</body>
+</html>
